@@ -1,3 +1,8 @@
+"""Modelos Pydantic de datos compartidos por el sistema RAG.
+
+Define las estructuras para fuentes, preguntas, datasets y resultados de
+búsqueda, con validación de rangos y formatos.
+"""
 import uuid
 from typing import Union
 

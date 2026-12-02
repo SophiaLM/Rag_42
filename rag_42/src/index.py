@@ -1,3 +1,8 @@
+"""Índice invertido BM25 para indexar, persistir y buscar chunks del corpus.
+
+Construye el índice a partir de chunks tokenizados, lo guarda/carga en disco y
+permite recuperar las fuentes más relevantes para una consulta.
+"""
 import json
 import math
 
